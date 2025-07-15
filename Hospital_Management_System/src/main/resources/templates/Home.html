@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Home</title>
+<style>
+body{
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif ;
+  display: flex;
+  background-color:#f2f2f2;
+  margin:0;
+  min-height: 100vh;
+  align-items:center;
+  justify-content: center; 
+}
+
+.a-container{
+  padding: 30px 40px;
+  border-radius: 8px;
+  background-color:#fff;
+  text-align:center;
+  width:400px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);   
+}
+
+.a-container h1{
+    color: #2c3e50;
+    margin-bottom: 25px;
+ }
+ 
+ .a-container a{
+    padding: 12px 20px;
+    display: block;
+    background-color: #3498db;
+    border-radius: 35px;
+    text-decoration: none;
+    margin-bottom: 20px;
+    font-weight: 500;
+    color: white;
+    transition: background-color 0.3s ease;
+ }
+ 
+ .a-container a:hover{
+    background-color: #2980b9;
+ }
+ 
+ </style>
+</head>
+<div class="a-container">
+
+<body>
+<h1>Hospital Dashboard</h1>
+<a href="add_patient">Add Patient</a>
+<a href="show_patients">Patients</a>
+<a href="add_appointment">Take Appointment</a>
+<a href="show_appointments">Appointments</a>
+
+</body>
+</div>
+</html>

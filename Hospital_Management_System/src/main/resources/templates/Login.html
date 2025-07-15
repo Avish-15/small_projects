@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+<style>
+
+body{
+   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif ;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   margin: 0;
+   min-height: 100vh;
+   background-color: #f2f2f2;
+   
+}
+
+
+.container{
+   padding: 30px 40px;
+   border-radius: 8px;
+   background-color:#fff;
+   box-shadow:0 4px 12px rgba(0,0,0,0.1);
+   width:300px;
+   text-align: center;
+   
+}
+
+.container h1{
+   color: #2c3e50;
+   margin: 20px;
+   
+}
+
+.container input {
+	padding: 10px 20px;
+	border-radius: 8px;
+	border: 1px solid #ccc;
+	margin-bottom: 25px;
+} 
+
+.container input:focus {
+	border-color: #3498db;
+	outline: none;
+	
+}
+.container-action input[type="submit"]{
+   background-color: #3498db;
+   padding: 12px 20px;
+   border-radius: 35px;
+   margin-bottom: 20px;
+   color:white;
+   font-weight: 500;
+   transition: background-color 0.3s ease;
+}
+
+.container-action input[type="submit"]:hover {
+	background-color: #2980b9;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Login</h1>
+<form th:action="@{/loginform}" th:object="${user}" method="post">
+<div th:if="${errormsg}">
+<h3 style="color:red" th:text="${errormsg}"/>
+</div>
+<input type="text" th:field="*{username}" placeholder="Username" required/>
+<input type="password" th:field="*{password}" placeholder="Password" required/>
+
+
+<div class="container-action">
+<input type="submit" value="Login"/>
+</div>
+</form>
+</div>
+</body>
+</html>
